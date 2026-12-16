@@ -71,7 +71,7 @@ Check it: `curl http://localhost:8100/status` should print JSON with `"ready": t
 ### 2. Install iOS Pilot
 
 ```bash
-pip install git+https://github.com/<your-username>/ios-pilot-mcp.git
+pip install git+https://github.com/NVSROUNITED/ios-pilot-mcp.git
 # or, from a clone:  pip install .
 ```
 
